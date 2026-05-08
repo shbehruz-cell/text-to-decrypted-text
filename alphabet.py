@@ -13,7 +13,7 @@ class alphabetwin(QWidget):
             self.lst.addItem(f"   {key}                     {value}")
         self.btn_back = QPushButton("Back")
         self.btn_back.clicked.connect(self.back)
-
+        f.close()
         self.v_main.addWidget(self.lbl)
         self.v_main.addWidget(self.lst)
         self.v_main.addWidget(self.btn_back)

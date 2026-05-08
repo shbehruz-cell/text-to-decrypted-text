@@ -36,7 +36,7 @@ class textwin(QWidget):
         data = json.load(f)
         matn = self.edit.text()
         natija = str()
-
+        f.close()
         for i in matn:
             natija += data[i]
         self.lst.addItem(natija)

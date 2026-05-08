@@ -42,3 +42,4 @@ class dewin(QWidget):
                 if value == i:
                     natija += key
         self.lst.addItem(natija)            
+        f.close()
